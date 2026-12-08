@@ -19,9 +19,10 @@ public class ProductService : IProductService
             throw new ArgumentException("Price and quantity must be gt 0");
 
         decimal total = unitPrice * quantity;
-
-        if(quantity >=10) return total *0.9m;
+        
         if(quantity >=50) return total *0.8m;
+        if(quantity >=10) return total *0.9m;
+       
 
         return total;
     }
