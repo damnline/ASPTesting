@@ -38,7 +38,7 @@ namespace ShopApi.Controllers
         {
             try
             {
-                var created = _productService.CreateAsync(request);
+                var created = await _productService.CreateAsync(request);
                 return CreatedAtAction(nameof(GetById), new{id=created.Id}, created);
             }
             catch (ArgumentException ex)

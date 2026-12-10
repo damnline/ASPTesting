@@ -11,6 +11,10 @@ public class ProductServiceTests
     private readonly Mock<IProductRepository> _repoMock;
     private readonly ProductService _service;
 
+    /*
+    Створюєте тест-кейс, з параметрами, перевірити що при пустій назві чи нульовій ціні викидається ArgumentException
+    
+    */
     public ProductServiceTests()
     {
         _repoMock = new Mock<IProductRepository>();
